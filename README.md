@@ -11,6 +11,6 @@ I help founders and growing teams keep daily operations running smoothly through
 - **Additional Background:** Data operations, workflow automation basics, and short-form multimedia editing
 
 #### Links
-- **Interactive VA & CRM Portfolio:** [View Live Portfolio](https://YOUR-USERNAME.github.io)
+- **Interactive VA & CRM Portfolio:** [View Live Portfolio](https://michmarcelino.netlify.app/)
 - **Creative & Technical Operations Portfolio:** [View Additional Work](https://michmarcelino-portfolio.netlify.app/)
 - **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/michmarcelino-nidrelidastudios)
